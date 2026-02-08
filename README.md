@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Data Scientist passionate about turning data into intelligent solutions.<br>I love building AI models that can see, hear, and predict—whether it’s deep learning for audio recognition, computer vision, or scalable ML pipelines in the cloud.<br>Always curious, always learning, always coding. 🚀
+I’m a Data Scientist passionate about turning data into intelligent solutions.<br>I love building Ml and DL  models that can see, hear, and predict—whether it’s deep learning for audio recognition, computer vision, or scalable ML pipelines in the cloud.<br>Always curious, always learning, always coding. 🚀
 
 
 ## 🌐 Socials:
